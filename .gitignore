@@ -1,0 +1,9 @@
+venv/
+*.mp4
+*.avi
+*.mkv
+*.mov       
+*.wmv  
+*.mpeg
+*.mp3
+*.wav
